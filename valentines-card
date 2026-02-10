@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Mauve Memories</title>
+    <style>
+        :root {
+            --mauve-dark: #67595E;
+            --mauve-main: #99848C;
+            --mauve-light: #C8ABB3;
+            --mauve-pale: #E8D2D6;
+            --gold: #D4AF37;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, var(--mauve-pale), #ffffff);
+            font-family: 'Times New Roman', serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Falling Hearts */
+        .heart {
+            position: fixed;
+            color: var(--mauve-main);
+            font-size: 20px;
+            top: -20px;
+            z-index: -1;
+            user-select: none;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(105vh) rotate(360deg); }
+        }
+
+        /* Feature Box & Floral Border */
+        .card-container {
+            background: white;
+            border: 15px solid transparent;
+            border-image: url('https://www.transparenttextures.com/patterns/floral-paper.png') 30 round;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin: 40px 20px;
+            max-width: 600px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        /* Envelope Design */
+        .envelope-wrapper {
+            position: relative;
+            width: 280px;
+            height: 180px;
+            background: var(--mauve-light);
+            margin: 40px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.5s;
+        }
+
+        .wax-seal {
+            width: 60px;
+            height: 60px;
+            background: var(--mauve-dark);
+            border-radius: 50%;
